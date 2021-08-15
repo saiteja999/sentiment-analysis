@@ -115,4 +115,4 @@ New to deep learning or NLP? These guides explain every concept used in this pro
 
 ## Reference
 
-> Salur, M. U., & Aydın, İ. (2021). A Novel Hybrid Deep Learning Model for Sentiment Classification. *IEEE Access*, 9, 22–30. [https://doi.org/10.1109/ACCESS.2020.3046560](https://doi.org/10.1109/ACCESS.2020.3046560)
+> Salur, M. U., & Aydın, İ. (2021). A Novel Hybrid Deep Learning Model for Sentiment Classification. *IEEE Access*, 9, 22–30. [ResearchGate](https://www.researchgate.net/publication/340120989_A_Novel_Hybrid_Deep_Learning_Model_for_Sentiment_Classification)
